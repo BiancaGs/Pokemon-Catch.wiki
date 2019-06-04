@@ -11,7 +11,7 @@
 
 Nesta fase foram adicionados dois objetos adicionais: outro Pokémon (Bulbasaur) e uma Pokeball, ambos em formato OBJ/MTL. Foi adicionado também um plano à cena, junto com uma textura (grama). 
 <br>
-Em termos de interação com o usuário, foi adicionado zoom ao controle de órbita. Deste modo, é possível controlar a câmera à partir das setas do teclado, e à partir do botão de scroll do mouse. 
+Em termos de interação com o usuário, foi adicionado zoom ao controle de órbita. Deste modo, é possível controlar a câmera à partir das setas do teclado, e à partir do botão de scroll do mouse. Além disso, foi adicionada movimentação a Pokeball, através das teclas W, A, S, D.
 <br>
 Em relação às diferentes câmeras, foram adicionados dois botões à interface para alternar entre as câmeras Perspectiva e Ortográfica.
 
