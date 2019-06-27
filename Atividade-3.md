@@ -13,6 +13,8 @@ O modelo de iluminação Phong utiliza todos os termos de iluminação: luz ambi
 
 ### Curva de Bézier
 
+Nesta fase, adicionamos o movimento de um objeto, esfera, criado para representar o sol, através da curva de Bézier. Não apenas o objeto se movimenta, mas também a luz, assim também podemos observar no plano a movimentação da luz sobre os demais objetos (Pokemon) e as sombras geradas. Para conseguir visualizar a curva de Bézier e o movimento da esfera e da luz, basta diminuir o zoom quando a câmera da cena estiver selecionada.
+
 ## Extras
 
 Nesta fase, realizamos a alteração das câmeras, retiramos a câmera ortográfica e adicionamos uma nova câmera perspectiva que acompanha a posição da Pokeball. A posição da câmera perspectiva principal também foi alterada.<br>
