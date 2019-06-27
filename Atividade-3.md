@@ -21,4 +21,4 @@ Nesta fase, realizamos a alteração das câmeras, retiramos a câmera ortográf
 
 Foi adicionado animação à Pokeball, que agora abre e fecha, além de se movimentar para frente (tecla W), para trás (tecla S) e para os lados, direita (tecla D) e esquerda (tecla A).<br>
 
-Também foram adicionados efeitos de luz e sombra, juntamente a um controle da posição e intensidade. Junto a luz também adicionamos um objeto que representará o sol.
+Também foram adicionados efeitos de luz e sombra, juntamente a um da intensidade. Junto a luz também adicionamos um objeto que representará o sol.
