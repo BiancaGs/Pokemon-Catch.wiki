@@ -31,5 +31,5 @@ Também houve a adição de mais objetos, texturas e shaders. Também houve a ad
 
 ## Continuações Futuras
 
-
+Adicionar mais pókemon, assim conforme a pokeball captura os pokémon presente no plano, mais pokémon são adicionados. Outra ideia para continuações futuras seria adicionar mecanismos que aumentem o tempo disponível para o usuário poder realizar a captura, por exemplo um objeto especial, ou dificultem que o usuário capture todos os pokémon. Além disso, poderíamos adicionar objetos, pokémon, com diferentes pontuações(valores).
 
