@@ -21,7 +21,7 @@ Ao iniciar o jogo é apresentado uma tela contendo o nome do jogo e um botão pa
 
 O nome dado ao jogo é: Pokémon Catch, neste jogo o usuário deve capturar, utilizando a pokeball, todos os pokémon distribuídos pelo plano em um determinado tempo. De acordo com o tempo em que o usuário leva para capturar todos os pokémon será gerado uma pontuação e uma classificação por estrelas. Caso o usuário não consigo capturar todos os pókemon no tempo limite, então perderá o jogo. 
 
-O jogo, Pokémon Cath, apresenta cinco pokémon, uma pokeball, um plano e uma esfera que representa o sol. A pokeball é animada, abre e fecha, além de se movimentar para frente, trás, esquerda e direita. A esfera que representa o sol e a luz realizam um movimento através da curva de bézier, é possível notar no plano a iluminação e os efeitos de sombra gerados. O modelo de tonalização e iluminação adotado foi o Phong com shader próprio, como descrito na fase anterior.
+O jogo, Pokémon Catch, apresenta cinco pokémon, uma pokeball, um plano e uma esfera que representa o sol. A pokeball é animada, abre e fecha, além de se movimentar para frente, trás, esquerda e direita. A esfera que representa o sol e a luz realizam um movimento através da curva de bézier, é possível notar no plano a iluminação e os efeitos de sombra gerados. O modelo de tonalização e iluminação adotado foi o Phong com shader próprio, como descrito na fase anterior.
 
 ## Extras
 
