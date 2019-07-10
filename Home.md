@@ -10,5 +10,5 @@ Na aba da <b>Atividade 4</b> é possível encontrar a descrição completa do pr
 
 ## Visualização
 
-Para visualizar/testar o projeto, basta clonar o repositório e rodar o comando `npm install` no terminal.
+Para visualizar/testar o projeto, é preciso clonar o repositório, rodar o comando `npm install` no terminal e <b>colocar os arquivos do projeto em um servidor local</b>. O servidor local utilizado pelo grupo foi o `XAMPP`.
 
